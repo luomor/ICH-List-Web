@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /artifacts/
+Disallow: /test-results/
+
+Sitemap: https://ich.luomor.com/sitemap.xml
